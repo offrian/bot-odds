@@ -1,0 +1,24 @@
+{
+  "name": "bot-odds",
+  "version": "1.0.0",
+  "description": "Bot para monitoramento de odds usando Puppeteer e Telegram",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "bot",
+    "odds",
+    "puppeteer",
+    "telegram"
+  ],
+  "author": "Rian",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-telegram-bot-api": "^0.66.0",
+    "puppeteer": "^24.25.0"
+  }
+}
